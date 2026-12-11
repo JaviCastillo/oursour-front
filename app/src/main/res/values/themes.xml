@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.OurSour" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Splash Screen theme -->
+    <style name="Theme.OurSour.Starting" parent="Theme.SplashScreen">
+        <!-- Set your background color here (e.g., black or a reference like @color/black) -->
+        <item name="windowSplashScreenBackground">#000000</item>
+
+        <!-- (Optional) Set your icon image if you have one -->
+        <!-- <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item> -->
+
+        <!-- Switch back to your main app theme after loading -->
+        <item name="postSplashScreenTheme">@style/Theme.OurSour</item>
+    </style>
+</resources>
